@@ -20,28 +20,12 @@
 
 <h2 align="center">👨‍💻 About Me</h2>
 
-<table align="center">
-<tr>
-
-<td width="68%" valign="top">
-
 - 🎓 Software Engineering at the **University of Calgary**, class of 2028.
 - 🤖 Product Engineer Intern at **Sustentra**: built an eval harness for AI document extraction (98.6 to 100% precision) and cut silent extraction errors from 9 to 0.
 - ⚡ Software Engineer Intern at **ATCO**: a Databricks + dbt pipeline monitoring 20,000 project records daily, and moved 200 engineers onto Power Apps.
 - 🚛 Co-Founder of **TowQuick**: web, iOS and ops apps on React Native, TypeScript, Node.js and PostgreSQL, plus an AI voice agent that books tows.
 - 🏆 Cannon Lachapelle Award ($10,000) and People's Choice at Hunter Hub ($2,500).
 - 🌎 Open to software engineering roles anywhere in North America.
-
-</td>
-
-<td width="32%" align="center" valign="middle">
-
-<img src="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/main/art/avatar.png" width="210" alt="Illustrated Thanishque with headphones, coding in front of the New York skyline" />
-
-</td>
-
-</tr>
-</table>
 
 
 <h2 align="center">💻 Tech Stack</h2>
@@ -75,12 +59,12 @@
 </p>
 
 
-<h2 align="center">🐍 Contribution Graph</h2>
+<h2 align="center">📊 Recent Contributions</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/output/contributions-dark.svg">
+    <img src="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/output/contributions-light.svg" alt="My GitHub contributions over the last 3 months" width="100%">
   </picture>
 </p>
 
