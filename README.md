@@ -36,7 +36,7 @@
 
 <td width="32%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/main/art/th-mark.png" width="140" alt="TH monogram" />
+<img src="https://raw.githubusercontent.com/thanishqueharshaabusiness/thanishqueharshaabusiness/main/art/avatar.png" width="210" alt="Illustrated Thanishque with headphones, coding in front of the New York skyline" />
 
 </td>
 
